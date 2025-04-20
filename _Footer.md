@@ -1,0 +1,1 @@
+This repository contains the work I completed for a course at Portland State University, taught by Professor Christof Teuscher. It includes various challenges, paper reviews, and a project, all of which were part of the course requirements.
